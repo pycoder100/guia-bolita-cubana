@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolita Cubana — Guía Oficial Interactiva</title>
+  <meta name="description" content="Guía oficial interactiva de Bolita Cubana: aprende a jugar paso a paso, consultar resultados de 7 dígitos, usar MiTransfer y Banco Metropolitano, y ahorrar datos en Cuba.">
+  <meta name="theme-color" content="#0a080a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Bolita Cubana Inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="gBall" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#FFE28A"/>
+              <stop offset="55%" stop-color="#F5B82E"/>
+              <stop offset="100%" stop-color="#9F6A05"/>
+            </radialGradient>
+            <radialGradient id="cRing" cx="50%" cy="50%" r="50%">
+              <stop offset="68%" stop-color="#E11D48" stop-opacity="0"/>
+              <stop offset="100%" stop-color="#E11D48" stop-opacity="0.9"/>
+            </radialGradient>
+          </defs>
+          <rect width="40" height="40" rx="12" fill="#1A1217" stroke="#47333C"/>
+          <circle cx="20" cy="20" r="14" fill="url(#cRing)"/>
+          <circle cx="20" cy="20" r="10.5" fill="url(#gBall)"/>
+          <ellipse cx="16.5" cy="16" rx="3.4" ry="2" transform="rotate(-24 16.5 16)" fill="#FFF8DC" fill-opacity="0.72"/>
+        </svg>
+        <span>Bolita Cubana<small>Guía Oficial</small></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones principales">
+        <a href="#video-tour">Video Tour</a>
+        <a href="#pantallas">Pantallas</a>
+        <a href="#como-jugar">Cómo Jugar</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#conexion">Conexión</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#descargar" class="btn btn-gold btn-sm nav-cta js-download-apk">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Descargar ahora
+      </a>
+
+      <button type="button" id="menuBtn" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#descargar" class="drawer-cta js-download-apk">↓ Descargar ahora (Android)</a>
+      <a href="#video-tour">▶ Video-Tour Interactivo</a>
+      <a href="#pantallas">Pantallas de la App</a>
+      <a href="#como-jugar">Cómo Jugar y Rotación</a>
+      <a href="#simulador">Simulador de Jugada</a>
+      <a href="#pagos">Depósitos y Retiros</a>
+      <a href="#conexion">Modo Ahorro y Probar Red</a>
+      <a href="#faq">Preguntas Frecuentes</a>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero.jpg" alt="">
+    </div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse-dot"></span> Guía oficial responsive · Móvil y Laptop</span>
+        <h1>Domina <span class="gold-text">Bolita Cubana</span> en minutos.</h1>
+        <p class="hero-sub">
+          Aprende paso a paso a jugar con rotación automática (<strong>Georgia 3 · Florida 2 · New York 2</strong>),
+          revisar límites diarios, enviar depósitos y retiros seguros, ahorrar datos al máximo en Cuba
+          y consultar resultados de 7 dígitos al instante.
+        </p>
+        <div class="hero-actions">
+          <a href="#descargar" class="btn btn-gold btn-lg js-download-apk">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Descargar ahora
+          </a>
+          <a href="#video-tour" class="btn btn-ghost">▶ Ver Video-Tour</a>
+          <a href="#pantallas" class="btn btn-ghost">Explorar Pantallas</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip"><strong>7 Tiros</strong><span>Rotación diaria auto</span></div>
+          <div class="stat-chip"><strong>7 Dígitos</strong><span>Centena · Parlé · Fijo</span></div>
+          <div class="stat-chip"><strong>Ahorro ON</strong><span>Mínimo consumo Cuba</span></div>
+          <div class="stat-chip"><strong>100%</strong><span>Cola offline segura</span></div>
+        </div>
+      </div>
+
+      <!-- Teléfono principal de portada -->
+      <div class="hero-phone">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-status"><span>10:15 AM</span><span>4G ▂▄▆█</span></div>
+            <div class="conn-bar">
+              <div class="conn-left"><span class="pulse-dot"></span><div>En línea<small>Ahorro · 390 ms</small></div></div>
+              <span class="conn-pill">Sincronizado</span>
+            </div>
+            <div class="phone-body">
+              <div class="phone-card gold-border">
+                <div class="p-row">
+                  <div><p class="p-sub">Saldo disponible</p><p class="p-money">$1,250.00</p></div>
+                  <span class="p-pill gold">Cuba</span>
+                </div>
+                <div class="p-grid2" style="margin-top:8px">
+                  <div class="p-btn">Depositar</div>
+                  <div class="p-btn crimson">Retirar</div>
+                </div>
+              </div>
+              <div class="phone-card elevated">
+                <div class="p-row"><strong class="p-title">Georgia (3)</strong><span class="p-pill open">Día abierta</span></div>
+                <p class="p-sub">Día → Tarde → Noche</p>
+              </div>
+              <div class="phone-card gold-border">
+                <div class="p-row"><strong class="p-title">Florida (2)</strong><span class="p-pill open">En turno</span></div>
+                <p class="p-sub">Día → Noche · Cierra 1:10 PM</p>
+              </div>
+              <div class="phone-card">
+                <div class="p-row"><strong class="p-title">New York (2)</strong><span class="p-pill closed">Próxima</span></div>
+                <p class="p-sub">Día → Noche · Abre 11:00 AM</p>
+              </div>
+              <div class="phone-card win-border">
+                <div class="p-row"><strong>Último resultado</strong><span class="p-pill gold">123 56 78</span></div>
+                <p class="p-sub">Fijo: 78 · Pago automático activo</p>
+              </div>
+            </div>
+            <div class="phone-nav">
+              <span class="active"><i>⌂</i>Inicio</span>
+              <span><i>◎</i>Jugadas</span>
+              <span><i>▤</i>Billetera</span>
+              <span><i>★</i>Resultados</span>
+              <span><i>☺</i>Perfil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEO TOUR INTERACTIVO ================= -->
+  <section id="video-tour" class="section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">▶ Tour animado en vivo</span>
+        <h2>Mira cómo se usa la app paso a paso</h2>
+        <p>
+          Recorrido interactivo tipo video basado en las pantallas exactas de <strong>Bolita Cubana</strong>.
+          Pausa, retrocede, cambia la velocidad o salta directo al capítulo que quieras aprender.
+        </p>
+      </div>
+
+      <div class="tour-shell reveal">
+        <div class="tour-stage">
+          <div class="phone-frame" id="tourPhoneFrame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen" id="tourPhoneScreen"></div>
+            <div class="tap-cursor" id="tapCursor" aria-hidden="true"></div>
+            <div class="tour-toast" id="tourToast" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="tour-panel">
+          <span class="tour-info-badge" id="tourStepLabel">Capítulo 1 de 6</span>
+          <h3 id="tourTitle">Inicio y rotación automática</h3>
+          <p class="tour-caption" id="tourCaption"></p>
+
+          <div class="tour-progress-wrap" id="tourProgressWrap" role="progressbar" aria-label="Progreso del capítulo">
+            <div class="tour-progress-fill" id="tourProgressFill"></div>
+          </div>
+
+          <div class="tour-controls">
+            <button type="button" class="btn btn-gold btn-sm" id="playPauseBtn">❚❚ Pausar</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="prevChapterBtn">‹ Anterior</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="nextChapterBtn">Siguiente ›</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="speedBtn" title="Velocidad de reproducción">1×</button>
+          </div>
+
+          <div class="tour-chapters" id="tourChapters"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERÍA DE PANTALLAS REALES ================= -->
+  <section id="pantallas">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pantallas de la app</span>
+        <h2>Explora cada pantalla al detalle</h2>
+        <p>Toca cualquier pantalla para ampliarla y ver exactamente qué hace cada botón.</p>
+      </div>
+
+      <div class="filter-row reveal" role="tablist" aria-label="Filtrar pantallas">
+        <button type="button" class="filter-btn active" data-filter="all">Todas (8)</button>
+        <button type="button" class="filter-btn" data-filter="jugador">Jugador</button>
+        <button type="button" class="filter-btn" data-filter="billetera">Billetera</button>
+        <button type="button" class="filter-btn" data-filter="ayuda">Ayuda</button>
+      </div>
+
+      <div class="screens-grid reveal">
+        <!-- 1. Inicio -->
+        <article class="screen-card" data-category="jugador"
+          data-title="Inicio (HomeScreen)"
+          data-desc="Tu tablero principal con saldo disponible, estado real de conexión y las 3 familias de loterías en rotación automática."
+          data-points="Barra superior con estado real (En línea · Ahorro · ms) y acceso rápido a cola offline.|Tarjeta de saldo con botones directos a Depositar y Retirar.|Loterías ordenadas: Georgia (3 tiros), Florida (2) y New York (2), marcando automáticamente el turno abierto.|Acceso directo al último resultado de 7 dígitos y notificaciones.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>10:15</span><span>4G</span></div>
+              <div class="conn-bar"><div class="conn-left"><span class="pulse-dot"></span><div>En línea<small>Ahorro</small></div></div><span class="conn-pill">OK</span></div>
+              <div class="phone-body">
+                <div class="phone-card gold-border"><p class="p-sub">Saldo</p><p class="p-money" style="font-size:18px">$1,250</p><div class="p-grid2"><span class="p-btn">Depositar</span><span class="p-btn crimson">Retirar</span></div></div>
+                <div class="phone-card"><div class="p-row"><b>Georgia (3)</b><span class="p-pill open">Día</span></div><p class="p-sub">Día → Tarde → Noche</p></div>
+                <div class="phone-card gold-border"><div class="p-row"><b>Florida (2)</b><span class="p-pill open">En turno</span></div><p class="p-sub">Día → Noche</p></div>
+                <div class="phone-card"><div class="p-row"><b>New York (2)</b><span class="p-pill closed">Próx.</span></div><p class="p-sub">Día → Noche</p></div>
+              </div>
+              <div class="phone-nav"><span class="active"><i>⌂</i>Inicio</span><span><i>◎</i>Jugar</span><span><i>▤</i>Pago</span><span><i>★</i>Res.</span><span><i>☺</i>Perfil</span></div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>1. Inicio</h3><p>Saldo, rotación y estado de red</p></div>
+        </article>
+
+        <!-- 2. Realizar Jugada -->
+        <article class="screen-card" data-category="jugador"
+          data-title="Realizar Jugada (PlayBetScreen)"
+          data-desc="Pantalla pensada para jugar rápido incluso con señal lenta en Cuba, controlando límites antes de enviar."
+          data-points="Chips superiores de un toque: Ahorro ON (muestra latencia real en ms) y Probar red (<200 bytes).|Selector de 2 niveles: primero estado (Georgia 3 · Florida 2 · NY 2), luego el tiro exacto.|Tarjeta de límites disponibles hoy para Fijo, Corrido, Parlé y Centena.|Armador rápido que calcula el Total automáticamente o escritura libre.|Si se corta la señal, la jugada se guarda en cola offline sin duplicarse.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>10:18</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">Realizar jugada</p>
+                <div class="p-grid2"><span class="p-chip active">⚡ Ahorro</span><span class="p-chip">◉ Probar</span></div>
+                <div class="p-grid2"><span class="p-chip active">Florida (2)</span><span class="p-chip">Georgia (3)</span></div>
+                <div class="phone-card gold-border"><p class="p-sub">Límites hoy</p><div class="p-grid2"><span class="p-chip">Fijo $420</span><span class="p-chip">Cor. $380</span><span class="p-chip">Parlé $190</span><span class="p-chip">Cent. $160</span></div></div>
+                <div class="p-input mono">44 fijo 5
+12-34 parle 2
+Total 7</div>
+                <div class="p-btn">Confirmar y enviar</div>
+              </div>
+              <div class="phone-nav"><span><i>⌂</i>Inicio</span><span class="active"><i>◎</i>Jugar</span><span><i>▤</i>Pago</span><span><i>★</i>Res.</span><span><i>☺</i>Perfil</span></div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>2. Realizar Jugada</h3><p>Límites, Ahorro ON y Total auto</p></div>
+        </article>
+
+        <!-- 3. Depósito -->
+        <article class="screen-card" data-category="billetera"
+          data-title="Depósito Manual (DepositScreen)"
+          data-desc="Solicita recargas por MiTransfer o Banco Metropolitano con comprobante y teléfono obligatorio para confirmar."
+          data-points="Elige MiTransfer o Banco Metropolitano y copia los datos de pago con un toque.|Ingresa el importe exacto que transferiste.|Completa el Número de móvil a confirmar (campo obligatorio para validar tu pago).|Escribe el número de referencia y adjunta la captura desde tu galería (sin pedir permisos invasivos).">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>10:25</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">← Depósito manual</p>
+                <div class="p-grid2"><span class="p-chip active">MiTransfer</span><span class="p-chip">Banco M.</span></div>
+                <div class="phone-card gold-border"><p class="p-sub">Copiar datos:</p><b style="color:var(--gold-bright)">5555 ••••</b></div>
+                <div class="p-input"><label>Importe ($)</label>500.00</div>
+                <div class="p-input" style="border-color:var(--gold)"><label>Móvil a confirmar *</label>+53 5123 4567</div>
+                <div class="p-input"><label>Referencia</label>MT-849302</div>
+                <div class="p-chip">▤ Subir captura</div>
+                <div class="p-btn">Enviar solicitud</div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>3. Depósito Manual</h3><p>Móvil a confirmar + comprobante</p></div>
+        </article>
+
+        <!-- 4. Retiro -->
+        <article class="screen-card" data-category="billetera"
+          data-title="Retiro Manual (WithdrawScreen)"
+          data-desc="Cobra tus premios con saldo protegido y cola offline automática si se va la señal durante el envío."
+          data-points="Muestra tu saldo disponible para retirar en tiempo real.|Selecciona el método (MiTransfer o Tarjeta Banco Metropolitano).|Ingresa tu número de móvil a confirmar y los datos exactos de destino.|El importe queda reservado hasta que nuestro equipo complete la transferencia.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>11:02</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">← Retiro manual</p>
+                <div class="phone-card gold-border"><p class="p-sub">Disponible</p><p class="p-money" style="font-size:18px">$1,250.00</p></div>
+                <div class="p-grid2"><span class="p-chip active">MiTransfer</span><span class="p-chip">Tarjeta BM</span></div>
+                <div class="p-input"><label>Importe a retirar</label>300.00</div>
+                <div class="p-input" style="border-color:var(--gold)"><label>Móvil a confirmar *</label>+53 5123 4567</div>
+                <div class="p-input"><label>Datos destino</label>5123 4567 / Tarjeta</div>
+                <div class="p-btn crimson">Solicitar retiro</div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>4. Retiro Manual</h3><p>Reserva segura y confirmación</p></div>
+        </article>
+
+        <!-- 5. Resultados 7 dígitos -->
+        <article class="screen-card" data-category="jugador"
+          data-title="Resultados 7 Dígitos e Histórico"
+          data-desc="Visualiza cada tiro con Centena, Parlé y Fijo separados por color y busca números en el archivo local sin internet."
+          data-points="Cada resultado muestra los 7 dígitos completos (ej: 123 56 78).|Rojo = Centena (123), Azul = primeros 2 del Parlé (56), Oro = Fijo (78).|Buscador instantáneo offline por posición (Fijo, Parlé, Centena o cualquiera) y rango de fecha.|Al publicarse el resultado, los Fijos ganadores se calculan automáticamente.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>1:35</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">Resultados (7 díg.)</p>
+                <div class="phone-card gold-border">
+                  <div class="p-row"><b>Florida Día</b><span class="p-pill open">Hoy</span></div>
+                  <div class="p-digits" style="gap:3px">
+                    <span class="digit-ball centena" style="width:22px;height:22px;font-size:10px">1</span>
+                    <span class="digit-ball centena" style="width:22px;height:22px;font-size:10px">2</span>
+                    <span class="digit-ball centena" style="width:22px;height:22px;font-size:10px">3</span>
+                    <span class="digit-ball corrido" style="width:22px;height:22px;font-size:10px">5</span>
+                    <span class="digit-ball corrido" style="width:22px;height:22px;font-size:10px">6</span>
+                    <span class="digit-ball" style="width:22px;height:22px;font-size:10px">7</span>
+                    <span class="digit-ball" style="width:22px;height:22px;font-size:10px">8</span>
+                  </div>
+                </div>
+                <div class="p-input"><label>Buscar</label>78</div>
+                <div class="p-grid2"><span class="p-chip active">Fijo</span><span class="p-chip">Parlé</span></div>
+                <div class="phone-card win-border"><b>Georgia Noche</b><p class="p-sub">456 12 78</p></div>
+              </div>
+              <div class="phone-nav"><span><i>⌂</i>Inicio</span><span><i>◎</i>Jugar</span><span><i>▤</i>Pago</span><span class="active"><i>★</i>Res.</span><span><i>☺</i>Perfil</span></div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>5. Resultados 7 Dígitos</h3><p>Búsqueda offline por posición</p></div>
+        </article>
+
+        <!-- 6. Historial / Cola Offline -->
+        <article class="screen-card" data-category="billetera"
+          data-title="Historial y Cola Offline (HistoryScreen)"
+          data-desc="Controla tus tickets registrados, premios pagados y cualquier jugada guardada en el teléfono esperando señal."
+          data-points="Cada envío pendiente guarda una clave única (idempotencia) para evitar cobros o jugadas duplicadas.|Puedes reenviar manualmente con un toque o borrar borradores pendientes.|Conserva tus últimos tickets guardados localmente en Room incluso sin internet.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>2:10</span><span>3G</span></div>
+              <div class="phone-body">
+                <p class="p-title">Historial de jugadas</p>
+                <div class="phone-card warn-border">
+                  <div class="p-row"><b>En cola local</b><span class="p-pill pending">1 pend.</span></div>
+                  <p class="p-sub">Florida Día · $10.00 · Clave segura</p>
+                  <div class="p-btn" style="margin-top:6px">Enviar ahora</div>
+                </div>
+                <div class="phone-card win-border">
+                  <div class="p-row"><b>#BC-4821</b><span class="p-pill open">Pagado</span></div>
+                  <p class="p-sub">44 fijo 5 · Premio acreditado</p>
+                </div>
+                <div class="phone-card">
+                  <div class="p-row"><b>#BC-4799</b><span class="p-pill gold">Registrado</span></div>
+                  <p class="p-sub">Georgia Tarde · $15.00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>6. Historial Offline</h3><p>Cola segura sin duplicados</p></div>
+        </article>
+
+        <!-- 7. Recuperar contraseña -->
+        <article class="screen-card" data-category="ayuda"
+          data-title="Recuperar Contraseña"
+          data-desc="Recupera tu acceso rápido y gratis mediante un enlace seguro enviado a tu correo."
+          data-points="Escribe tu correo registrado y toca Enviar enlace al correo.|Abre el correo en tu mismo teléfono y pulsa el enlace: regresa directo a Bolita Cubana.|Define tu nueva contraseña segura (mínimo 6 caracteres) e inicia sesión normalmente.|Recuerda revisar la carpeta de Spam o Promociones si no lo ves en unos segundos.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>3:04</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">← Recuperar clave</p>
+                <div class="phone-card gold-border">
+                  <p class="p-sub" style="color:#faf5ee">Te enviaremos un enlace seguro que abre directamente la app.</p>
+                </div>
+                <div class="p-input"><label>Correo registrado</label>jugador@correo.com</div>
+                <div class="p-btn">Enviar enlace al correo</div>
+                <div class="phone-card">
+                  <p class="p-sub">Paso 2 · Al abrir el correo:</p>
+                  <p class="p-sub" style="color:#4ade80;margin-top:3px">Se abre la app lista para guardar tu nueva contraseña.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>7. Recuperar Clave</h3><p>Enlace directo seguro a la app</p></div>
+        </article>
+
+        <!-- 8. Soporte en la app -->
+        <article class="screen-card" data-category="ayuda"
+          data-title="Soporte Directo en la App"
+          data-desc="Escribe cualquier duda sobre tus jugadas, depósitos o retiros sin salir de Bolita Cubana."
+          data-points="Envía mensajes con asunto claro (ej. Consulta de depósito, Ayuda con jugada).|Si se corta la señal, tu mensaje se guarda en cola local y se envía solo al volver internet.|Recibes notificación directa dentro de la app cuando el equipo te responde.|Mantén actualizado tu número de teléfono en Perfil para agilizar confirmaciones.">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status"><span>4:12</span><span>4G</span></div>
+              <div class="phone-body">
+                <p class="p-title">← Soporte</p>
+                <div class="phone-card">
+                  <p class="p-sub" style="color:#faf5ee"><b>Tú:</b> Hola, envié mi comprobante de MiTransfer.</p>
+                  <p class="p-sub" style="margin-top:2px">4:10 PM · Enviado</p>
+                </div>
+                <div class="phone-card gold-border">
+                  <p class="p-sub" style="color:var(--gold-bright)"><b>Soporte:</b> ¡Recibido! Ya estamos verificando tu depósito.</p>
+                  <p class="p-sub" style="margin-top:2px">4:11 PM</p>
+                </div>
+                <div class="p-input"><label>Escribe tu mensaje</label>Gracias, quedo atento.</div>
+                <div class="p-btn">Enviar mensaje</div>
+              </div>
+              <div class="phone-nav"><span><i>⌂</i>Inicio</span><span><i>◎</i>Jugar</span><span><i>▤</i>Pago</span><span><i>★</i>Res.</span><span class="active"><i>☺</i>Perfil</span></div>
+            </div>
+          </div>
+          <div class="screen-meta"><h3>8. Soporte</h3><p>Ayuda directa dentro de la app</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CÓMO JUGAR Y ROTACIÓN ================= -->
+  <section id="como-jugar" class="section-alt">
+    <div class="container">
+      <div class="split reveal">
+        <div class="split-media">
+          <div class="media-card">
+            <img src="assets/play_bets.jpg" alt="Ilustración de juego de Bolita Cubana en el móvil" loading="lazy">
+            <div class="media-caption">Rotación automática sin reguero · Límites renovados a $0 en cada sorteo</div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Guía para jugadores</span>
+          <h2 style="margin:12px 0 10px;font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:900;line-height:1.15">Cómo hacer tu jugada en 4 pasos</h2>
+          <p style="color:var(--text-2);margin:0">Todo está organizado para evitar confusiones y enviar tu ticket en segundos:</p>
+          <div class="steps-list">
+            <div class="step-item"><div class="step-num">1</div><div><h4>Elige la lotería y el turno</h4><p>Toca <strong>Georgia (3)</strong>, <strong>Florida (2)</strong> o <strong>New York (2)</strong>. El tiro marcado como <em>En turno</em> se abre y cierra automáticamente según la hora de Cuba.</p></div></div>
+            <div class="step-item"><div class="step-num">2</div><div><h4>Revisa los límites disponibles</h4><p>Verás cuánto queda disponible hoy para <strong>Fijo, Corrido, Parlé y Centena</strong>. En cada sorteo se reinician automáticamente a 0.</p></div></div>
+            <div class="step-item"><div class="step-num">3</div><div><h4>Arma tu jugada o escribe libre</h4><p>Usa los botones rápidos o pega tu texto. Termina siempre con una línea de <code>Total</code> (ej. <code>Total 91</code>).</p></div></div>
+            <div class="step-item"><div class="step-num">4</div><div><h4>Confirma con tranquilidad</h4><p>La app prioriza el envío sobre cualquier recarga de fondo. Si la señal falla, lo guarda en cola offline con clave única sin duplicarlo.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rotación automática exacta -->
+      <div class="rotation-grid reveal">
+        <div class="rot-card">
+          <h4>Georgia <span class="p-pill gold">3 tiros</span></h4>
+          <p style="margin:0;color:var(--text-2);font-size:0.86rem">Solo muestra los 3 tiros oficiales activos en rotación limpia:</p>
+          <div class="rot-chain">
+            <span class="rot-node live">Día</span><span>→</span>
+            <span class="rot-node">Tarde</span><span>→</span>
+            <span class="rot-node">Noche</span>
+          </div>
+        </div>
+        <div class="rot-card">
+          <h4>Florida <span class="p-pill gold">2 tiros</span></h4>
+          <p style="margin:0;color:var(--text-2);font-size:0.86rem">Abre y cierra automáticamente según horario oficial:</p>
+          <div class="rot-chain">
+            <span class="rot-node live">Día</span><span>→</span>
+            <span class="rot-node">Noche</span>
+          </div>
+        </div>
+        <div class="rot-card">
+          <h4>New York <span class="p-pill gold">2 tiros</span></h4>
+          <p style="margin:0;color:var(--text-2);font-size:0.86rem">Se rota solo al turno siguiente al cerrar el anterior:</p>
+          <div class="rot-chain">
+            <span class="rot-node">Día</span><span>→</span>
+            <span class="rot-node">Noche</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SIMULADOR INTERACTIVO ================= -->
+  <section id="simulador">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Practica antes de jugar</span>
+        <h2>Simulador rápido de jugada</h2>
+        <p>Prueba cómo se arma una jugada igual que dentro de la app y cópiala con un toque.</p>
+      </div>
+      <div class="sim-card reveal">
+        <div class="sim-grid">
+          <div>
+            <div class="sim-types">
+              <button type="button" class="filter-btn active" data-sim-type="fijo">Fijo</button>
+              <button type="button" class="filter-btn" data-sim-type="corrido">Corrido</button>
+              <button type="button" class="filter-btn" data-sim-type="parle">Parlé</button>
+              <button type="button" class="filter-btn" data-sim-type="centena">Centena</button>
+            </div>
+            <div class="sim-inputs">
+              <div class="field">
+                <label for="simNumber">Número</label>
+                <input id="simNumber" type="text" inputmode="numeric" maxlength="2" placeholder="Ej: 44">
+              </div>
+              <div class="field">
+                <label for="simAmount">Monto ($)</label>
+                <input id="simAmount" type="text" inputmode="decimal" value="5" placeholder="Ej: 5">
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <button type="button" class="btn btn-gold btn-sm" id="simAddBtn" style="flex:1">+ Agregar línea</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="simSampleBtn">Cargar ejemplo</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="simClearBtn">Limpiar</button>
+            </div>
+          </div>
+          <div>
+            <label for="simOutput" style="display:block;font-size:0.78rem;font-weight:700;color:var(--gold-bright);margin-bottom:5px">Texto listo para la app</label>
+            <textarea id="simOutput" class="sim-output" readonly placeholder="Aquí aparecerá tu jugada con el Total calculado..."></textarea>
+            <div class="sim-total">
+              <span>Total detectado: <span id="simTotal">$0.00</span></span>
+              <button type="button" class="btn btn-ghost btn-sm" id="simCopyBtn">Copiar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEPÓSITOS Y RETIROS ================= -->
+  <section id="pagos" class="section-alt">
+    <div class="container">
+      <div class="split reverse reveal">
+        <div class="split-media">
+          <div class="media-card">
+            <img src="assets/wallet_security.jpg" alt="Ilustración de billetera digital segura y verificación" loading="lazy">
+            <div class="media-caption">MiTransfer y Banco Metropolitano · Número de móvil a confirmar obligatorio</div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Billetera segura</span>
+          <h2 style="margin:12px 0 10px;font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:900;line-height:1.15">Depósitos y retiros sin errores</h2>
+          <div class="steps-list">
+            <div class="step-item"><div class="step-num">1</div><div><h4>Depositar saldo</h4><p>Elige <strong>MiTransfer</strong> o <strong>Banco Metropolitano</strong>, copia los datos, haz la transferencia, llena el monto, tu <strong>número de móvil a confirmar</strong>, la referencia y sube la captura desde tu galería.</p></div></div>
+            <div class="step-item"><div class="step-num">2</div><div><h4>Retirar ganancias</h4><p>Indica cuánto deseas retirar, elige el método, confirma tu <strong>número de móvil</strong> y el destino. El monto se reserva automáticamente hasta que nuestro equipo lo pague.</p></div></div>
+            <div class="step-item"><div class="step-num">3</div><div><h4>Aprobación rápida con historial</h4><p>En <strong>Billetera</strong> ves si tu solicitud está <em>Pendiente</em>, <em>Aprobada</em> o <em>Rechazada</em>, y recibes notificación directa cuando se actualiza.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONEXIÓN LENTA EN CUBA ================= -->
+  <section id="conexion">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ayuda de conexión</span>
+        <h2>Qué hacer si aparece un aviso de red</h2>
+        <p>Consulta esta tabla rápida para entender cada mensaje al instante.</p>
+      </div>
+
+      <div class="diag-table-wrap reveal">
+        <table class="diag-table">
+          <thead>
+            <tr>
+              <th>Aviso de “Probar red”</th>
+              <th>Qué significa realmente</th>
+              <th>Qué hacer al instante</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="p-pill open">Conectado · ms</span></td>
+              <td>Tu teléfono sí llega al servidor con normalidad.</td>
+              <td>Listo para jugar. Deja <strong>Ahorro ON</strong> activado.</td>
+            </tr>
+            <tr>
+              <td><span class="p-pill pending">SSL / Certificado</span></td>
+              <td>Fecha u hora del teléfono desajustadas o VPN interfiriendo.</td>
+              <td>Pon Fecha y hora en <strong>Automático</strong> o desactiva la VPN.</td>
+            </tr>
+            <tr>
+              <td><span class="p-pill closed">DNS / Sin acceso</span></td>
+              <td>Los datos tienen barras pero no salen hacia el servidor.</td>
+              <td>Activa/desactiva <strong>Modo Avión</strong>, cambia datos/Wi-Fi o quita VPN.</td>
+            </tr>
+            <tr>
+              <td><span class="p-pill pending">Tiempo agotado</span></td>
+              <td>La señal tardó demasiado al enviar la petición.</td>
+              <td>Tu jugada quedó en <strong>cola offline</strong> y no se duplicará.</td>
+            </tr>
+            <tr>
+              <td><span class="p-pill closed">Rechazo servidor</span></td>
+              <td>Internet funciona, pero hubo saldo insuficiente o límite lleno.</td>
+              <td>Lee el mensaje exacto del cartel y ajusta la jugada.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" class="section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Dudas rápidas</span>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary>¿Por qué aparece “Ahorro ON” en la barra superior?</summary>
+          <p>Es el modo ultraligero activado por defecto para que la app consuma menos datos que WhatsApp en Cuba. Desactiva la conexión fija de fondo y actualiza solo lo necesario cuando abres cada pestaña o deslizas para refrescar.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Se duplica mi jugada si se corta internet al confirmar?</summary>
+          <p>No. Cada jugada lleva una clave única de seguridad. Si se corta la señal, queda guardada en tu teléfono y se reenvía sola al recuperar conexión, sin registrarse nunca dos veces.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo recupero mi contraseña si la olvidé?</summary>
+          <p>En la pantalla de inicio de sesión toca <strong>¿Olvidaste tu contraseña?</strong>, escribe tu correo y pulsa <strong>Enviar enlace</strong>. Abre el correo en tu mismo teléfono y toca el enlace para entrar directo a la app y elegir una nueva contraseña.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Por qué solo salen 3 tiros de Georgia, 2 de Florida y 2 de New York?</summary>
+          <p>Para mantener la app limpia y fácil de usar. Georgia rota <strong>Día → Tarde → Noche</strong>; Florida y New York rotan <strong>Día → Noche</strong>, abriendo y cerrando solos según la hora de Cuba.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo confirmo mi depósito o retiro sin demoras?</summary>
+          <p>Asegúrate de llenar siempre tu <strong>número de móvil a confirmar</strong>, escribir correctamente el número de referencia y adjuntar la captura legible de tu transferencia.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DESCARGAR APP ================= -->
+  <section id="descargar" class="download-section">
+    <div class="container">
+      <div class="download-card reveal">
+        <div class="download-main">
+          <span class="eyebrow"><span class="pulse-dot"></span> App oficial para Android</span>
+          <h2>Descarga <span class="gold-text">Bolita Cubana</span> en tu móvil</h2>
+          <p>
+            Instala la versión más reciente optimizada para ahorrar datos en Cuba,
+            con resultados al instante y cola offline segura para tus jugadas.
+          </p>
+          <div class="download-actions">
+            <a href="#descargar" id="mainDownloadBtn" class="btn btn-gold btn-lg js-download-apk">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Descargar ahora
+            </a>
+            <span class="download-meta">Android 7.0+ · Archivo .apk</span>
+          </div>
+          <p id="downloadStatus" class="download-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="download-steps">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div>
+              <h4>Descarga el archivo</h4>
+              <p>Toca <strong>Descargar ahora</strong> y espera a que finalice la descarga de la app.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div>
+              <h4>Abre e instala</h4>
+              <p>Toca el archivo descargado en tus notificaciones o carpeta de Descargas.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div>
+              <h4>Permite la instalación</h4>
+              <p>Si Android lo pide, activa <strong>Permitir desde esta fuente</strong> y pulsa <strong>Instalar</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--gold-bright);font-size:1.05rem">Bolita Cubana</strong>
+        <p style="margin:4px 0 0">Guía oficial para jugadores · Adaptable a móvil, tablet o laptop.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#descargar" class="js-download-apk">Descargar App</a>
+        <a href="#video-tour">Video Tour</a>
+        <a href="#pantallas">Pantallas</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="btn btn-ghost btn-sm" onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-inner">
+      <button type="button" id="lbClose" class="lb-close" aria-label="Cerrar vista ampliada">×</button>
+      <div id="lbPhoneSlot"></div>
+      <div>
+        <span class="eyebrow">Detalle de pantalla</span>
+        <h3 id="lbTitle" style="margin:12px 0 6px;font-size:1.5rem;font-weight:900"></h3>
+        <p id="lbDesc" style="margin:0;color:var(--text-2)"></p>
+        <ul id="lbPoints" class="lb-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
