@@ -3,8 +3,8 @@
   // ===== 0. ENLACE DE DESCARGA DE LA APP (.apk) =====
   // Pega aquí tu enlace directo al archivo .apk para activar todos los botones "Descargar ahora":
   // - Opción A (recomendada): 'https://github.com/TU-USUARIO/TU-REPO/releases/latest/download/bolita-cubana.apk'
-  // - Opción B (misma carpeta): 'bolita-cubana.apk'
-  const APK_DOWNLOAD_URL = '';
+  // - Opción B (misma carpeta): 'cuba_bolita.apk'
+  const APK_DOWNLOAD_URL = 'https://github.com/pycoder100/guia-bolita-cubana/releases/download/Version1_0/cuba_bolita.apk';
 
   const downloadLinks = document.querySelectorAll('.js-download-apk');
   const downloadStatus = document.getElementById('downloadStatus');
@@ -12,7 +12,7 @@
     const isExternal = /^https?:\/\//i.test(APK_DOWNLOAD_URL);
     downloadLinks.forEach(link => {
       link.setAttribute('href', APK_DOWNLOAD_URL);
-      link.setAttribute('download', 'bolita-cubana.apk');
+      link.setAttribute('download', 'cuba_bolita.apk');
       if (isExternal) {
         link.setAttribute('rel', 'noopener noreferrer');
       }
